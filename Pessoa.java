@@ -1,4 +1,4 @@
-//abstract class Pessoa, que representa uma pessoa genérica, com atributos comuns como nome, cpf e email.
+//abstract class Pessoa, .que representa uma pessoa genérica, com atributos comuns como nome, cpf e email.
 //não pode ser copiada(instanciada)
 
 public abstract class Pessoa {      
